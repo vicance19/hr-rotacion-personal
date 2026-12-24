@@ -14,5 +14,5 @@ Análisis de la rotación de empleados (1.470 registros) con SQL para la explora
 - Power BI: medidas DAX, columna calculada de grupo de edad y segmentador por departamento
 
 ## Dashboard
-![Resumen](resumen.png)
-![Causas](causas.png)
+![Resumen](Resumen.png)
+![Causas](Causas.png)
